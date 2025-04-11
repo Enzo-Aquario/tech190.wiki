@@ -1,3 +1,3 @@
 I started working on the Flappy Bird project and managed to finished after some difficulties along the way. Some challenges I faced while creating the game are making sure every line of code is perfect otherwise a specific area of the game will not work or the whole game at will not functioned properly. I'm still happy on on how my Flappy Bird game turned out. 
 
-I've also started to brainstorm ideas on why I want to make specific type of games. I want to make an endless runner game because when I was younger I used to play one of the most popular endless runner game and it's called Subway Surfer but as I grew up I kind of stopped playing this type of game. So I decided that I'll make an endless runner game to recapture my feeling of appreciating this type of game.  
+I've also started to brainstorm ideas on why I want to make a specific type of games. 
