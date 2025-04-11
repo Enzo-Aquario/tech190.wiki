@@ -1,3 +1,1 @@
-I started working on the Flappy Bird project and managed to finished after some difficulties along the way. Some challenges I faced while creating the game are making sure every line of code is perfect otherwise a specific area of the game will not work or the whole game at will not functioned properly. I'm still happy on on how my Flappy Bird game turned out. 
-
 I've also started to brainstorm ideas on why I want to make a specific type of games. 
