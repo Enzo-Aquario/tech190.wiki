@@ -1,1 +1,1 @@
-I've also started to brainstorm ideas on why I want to make a specific type of games. 
+I've started to brainstorm on what is the type of game I wanna create and I decided to create an endless runner game because I used to play those kind of games a lot and I'm nostalgic. I thought about the story of the game and I think I managed to come out with a great idea. This game will take place in space and will be about cosmic cubes and their survival. I've also recorded a 5 minutes video of my complete Frappy Bird game, I showed the lines of coding I did and how the game works.  
