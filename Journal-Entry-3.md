@@ -1,1 +1,1 @@
-mm
+I've started working on my final project implementation and finished it. It took a long time to write everything down, but I know it was worth it because now I have a clear vision of where I'm going with the creation of my endless runner 2D game. I'll start coding my game Friday and I know it's going to be a long and tiring process but I'm excited to see the result of my first very own game! 
