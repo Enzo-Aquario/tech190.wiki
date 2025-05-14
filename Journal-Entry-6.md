@@ -1,0 +1,1 @@
+This week I made the final adjustments to my game to make sure everything works well before presenting it to my class. I created my 10 minutes video describing the process I undertook to create my game, I hope my explanation was clear enough. I also updated my final project implementation plan because I was missing 3 pages from the 20 pages required in total. 
